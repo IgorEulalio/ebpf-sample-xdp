@@ -1,0 +1,27 @@
+# Binaries
+xdp_tracker
+
+# Object files
+*.o
+
+# Go generated files (from go generate/bpf2go)
+ebpf_bpfeb.go
+ebpf_bpfel.go
+ebpf_bpfeb.o
+ebpf_bpfel.o
+
+# eBPF generated headers
+vmlinux.h
+
+# IDE
+.idea/
+
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+go.work
